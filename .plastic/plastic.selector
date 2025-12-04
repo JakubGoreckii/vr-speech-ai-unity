@@ -1,0 +1,3 @@
+repository "Inzynierka2/Inzynierka2@1375798278492@cloud"
+  path "/"
+    smartbranch "/main/UnityNative/dodanie generowania"

@@ -1,0 +1,13 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+          package="${applicationId}">
+
+    <!-- uprawnienie do nagrywania -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <!-- opcjonalnie: aby aplikacje mogła korzystać z mikrofonu, ale nie wymuszać go na urządzeniach -->
+    <uses-feature android:name="android.hardware.microphone" android:required="false"/>
+
+    <application>
+        <!-- ...istniejące/wymagane elementy ... -->
+    </application>
+</manifest>
